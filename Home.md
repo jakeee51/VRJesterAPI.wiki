@@ -1,4 +1,4 @@
-Welcome to the VR-Jester-API wiki!
+Welcome to the VR Jester API wiki!
 
 This wiki is intended only for developers. If you're someone who just needs to download the mod, feel free to grab it on [Modrinth](https://modrinth.com/mod/vrjesterapi).
 
